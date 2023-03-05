@@ -1,0 +1,12 @@
+Welcome to the Graphs-for-trigonometric-functions wiki!
+![image](https://user-images.githubusercontent.com/91279433/222948220-d444a36e-a5be-456f-97a1-c442ea08f655.png)
+![image](https://user-images.githubusercontent.com/91279433/222948229-150ff1e0-1a88-480c-9aaa-8bfb7e548cea.png)
+![image](https://user-images.githubusercontent.com/91279433/222948234-87ba0aa4-c363-4115-a285-ddd52cf73191.png)
+![image](https://user-images.githubusercontent.com/91279433/222948243-e6c4ece6-0ca9-4fa5-8290-c8108b557f1f.png)
+![image](https://user-images.githubusercontent.com/91279433/222948245-96a3c6f8-0222-4435-8b89-1abf5eca1ec5.png)
+![image](https://user-images.githubusercontent.com/91279433/222948248-e116c6d7-fde8-4484-afb7-3ff836f86a6b.png)
+![image](https://user-images.githubusercontent.com/91279433/222948256-1bebc265-cc65-4761-9f61-a46f0b62847a.png)
+![image](https://user-images.githubusercontent.com/91279433/222948261-93c2a2c8-951e-4876-8dca-ca8aaed06589.png)
+![image](https://user-images.githubusercontent.com/91279433/222948264-a6d714a6-8970-4641-a4d1-4f8887e5d998.png)
+![image](https://user-images.githubusercontent.com/91279433/222948272-98c55233-f4e0-473e-b893-647bed0c0b43.png)
+![image](https://user-images.githubusercontent.com/91279433/222948278-1f799eae-bc16-4ca9-9842-4b92d3855a14.png)
